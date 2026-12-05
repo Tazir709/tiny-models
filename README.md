@@ -12,7 +12,7 @@ The model has only been trained and evaluated on animated-style content. Its per
 
 ### How it works
 
-The model was trained using a modified, lighter version of the degradation pipeline from the BasicSR repository.
+The model was trained using a modified, lighter version of the degradation pipeline from the [BasicSR](https://github.com/XPixelGroup/BasicSR) repository.
 
 Training degradations include:
 
